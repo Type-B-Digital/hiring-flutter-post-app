@@ -78,10 +78,10 @@ Briefly describe what you implemented.
 
 **Testing checklist:**
 
-- [ ] Auth logic (login success/failure, token persistence, logout, session restore)
-- [ ] Repository layer (API calls, model mapping, error mapping)
-- [ ] Bloc/ChangeNotifier (state transitions, search debounce, pagination)
-- [ ] Data model (de)serialization
+- [x] Auth logic (login success/failure, token persistence, logout, session restore)
+- [x] Repository layer (API calls, model mapping, error mapping)
+- [x] Bloc/ChangeNotifier (state transitions, search debounce, pagination)
+- [x] Data model (de)serialization
 
 **Coverage report:** [percentage or link]
 
