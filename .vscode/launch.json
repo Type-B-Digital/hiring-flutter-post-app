@@ -1,0 +1,41 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "PROD",
+      "request": "launch",
+      "type": "dart",
+      "flutterMode": "release",
+      "args": [
+        "--dart-define-from-file=.env.prod"
+      ]
+    },
+    {
+      "name": "STAGE",
+      "request": "launch",
+      "type": "dart",
+      "flutterMode": "release",
+      "args": [
+        "--dart-define-from-file=.env.stage"
+      ]
+    },
+    // {
+    //   "name": "TEST",
+    //   "request": "launch",
+    //   "type": "dart",
+    //   "flutterMode": "profile",
+    //   "args": [
+    //     "--dart-define-from-file=.env.test"
+    //   ]
+    // },
+    {
+      "name": "DEV",
+      "request": "launch",
+      "type": "dart",
+      "flutterMode": "debug",
+      "args": [
+        "--dart-define-from-file=.env.dev"
+      ]
+    }
+  ]
+}
